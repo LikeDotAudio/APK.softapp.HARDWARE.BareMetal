@@ -1,0 +1,11 @@
+{
+  "id": "Bare_Metal",
+  "name": "Bare Metal Hardware Manager",
+  "category": "HARDWARE",
+  "icon": "🔩",
+  "group": "Pipeline",
+  "subGroup": "09b · Bare Metal",
+  "kind": "web",
+  "app": "APK:OS/Bare Metal/index.html",
+  "description": "EXECUTION: BARE METAL — real hardware interface doors: microphones, game controllers, HID, USB, serial ports, and WebMIDI."
+}
