@@ -10,3 +10,7 @@ USB, serial, MIDI and Bluetooth devices the browser has been given. Its `display
 - [Delivery](Documentation/🌍Publishing/DELIVERY.md) — which image carries it and where it lands.
 
 Remote: https://github.com/LikeDotAudio/APK.softapp.HARDWARE.BareMetal
+
+<!-- wiki:smoke -->
+**Smoke test** — ✅ PASS 1/1 since 2026-10-30 13:06 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+<!-- /wiki:smoke -->
