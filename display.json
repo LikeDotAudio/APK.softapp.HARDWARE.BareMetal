@@ -6,6 +6,6 @@
   "group": "Pipeline",
   "subGroup": "09b · Bare Metal",
   "kind": "web",
-  "app": "APK:OS/Bare Metal/index.html",
+  "route": "#/bare-metal",
   "description": "EXECUTION: BARE METAL — real hardware interface doors: microphones, game controllers, HID, USB, serial ports, and WebMIDI."
 }

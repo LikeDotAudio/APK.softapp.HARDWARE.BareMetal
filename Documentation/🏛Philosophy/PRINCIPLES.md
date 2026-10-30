@@ -17,19 +17,13 @@ microphones to prove they answer. The folder holds one file, `display.json`.
 3. **Its description names the same six doors the window opens.** `display.json:10` lists
    microphones, game controllers, HID, USB, serial ports and WebMIDI, which is what
    `OS/Bare Metal/transports/list-transports.js` enumerates.
+4. **A pointer points by route.** `"route": "#/bare-metal"` (`display.json:9`) is what `place_app`
+   carries and the Launch Pad opens (`PODS/POD.THIN/OS/Window Manager/launch-app/launch-app.js`);
+   an `app` would have to name a page, and the Bare Metal window is mounted by the shell, not served
+   as one.
 
 ## Where it breaks them
 
-- **The pointer does not point.** The softapp catalogue ignores `kind` and `app` for a folder under
-  Softapps (`server.py:2757`); a pointer must carry a `"route"`
-  (`server.py:3804`, `PODS/POD.THIN/OS/Window Manager/launch-app/launch-app.js:16`). This
-  `display.json` has no `route` and no `entry`, so the catalogue files it as `tech: "folder"` and the
-  Launch Pad opens a folder listing
-  (`PODS/POD.THIN/OS/Apps/Project/mount-project-app/mount-project-app.js:13`), not the Bare Metal
-  window. HARDWARE.Bluetooth reaches the same window correctly with `"route": "#/bare-metal"`.
-- **Dead path.** `"app": "APK:OS/Bare Metal/index.html"` (`display.json:9`) names a file that does
-  not exist; the Bare Metal window is mounted by `OS.mountBareMetal` from the shell, not served as a
-  page.
 - **Borrowed id.** `"id": "Bare_Metal"` (`display.json:2`) is the id of the OS display itself
   (`PODS/POD.THIN/OS/Bare Metal/display.json:2`). The catalogue names project apps by path, so it
   does not collide today, but the id says this folder is the display when it is not.
