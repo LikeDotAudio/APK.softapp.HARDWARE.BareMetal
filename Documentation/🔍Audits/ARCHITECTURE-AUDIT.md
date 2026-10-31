@@ -29,5 +29,3 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 2. **Good — no coupling in code.** `git ls-files` shows only `README.md` and `Documentation/**`; there is no Dockerfile, script, symlink or import.
 Findings 3–4 of the first pass (the implicit inverse dependency, the shallow smoke) were delivered — see [🌍Publishing/DELIVERY.md](../%F0%9F%8C%8DPublishing/DELIVERY.md).
 
-## From the SDK/contracts audit
-- **PR-04 wiki stale (open).** `wiki.py --check` reports 3 stale INDEX pages here (the uncommitted `Documentation/*/INDEX.md` and `Documentation/README.md` changes in the checkout). Waiting on the coordinator's `.apk.scripts/wiki.py` run, which the remediation rules reserve to the coordinator; nothing else in this repo is needed.
