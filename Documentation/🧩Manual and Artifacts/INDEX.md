@@ -7,6 +7,6 @@ How to use it and how it is built.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | HARDWARE.BareMetal architecture |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — HARDWARE.BareMetal |
 | [SMOKE.md](SMOKE.md) | Smoke test — HARDWARE.BareMetal |
 <!-- /wiki:index -->

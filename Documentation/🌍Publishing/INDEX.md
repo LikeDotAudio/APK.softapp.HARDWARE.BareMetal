@@ -7,5 +7,5 @@ How it is built, shipped, and where it lands — its delivery.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [DELIVERY.md](DELIVERY.md) | HARDWARE.BareMetal delivery |
+| [DELIVERY.md](DELIVERY.md) | Delivery — HARDWARE.BareMetal |
 <!-- /wiki:index -->
