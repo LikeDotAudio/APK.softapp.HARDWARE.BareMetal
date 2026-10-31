@@ -16,6 +16,6 @@ Nothing is built here. The tile reaches people in two ways, both from the OS dis
 
 This folder is the Launch Pad place of the OS `Bare_Metal` window; the tile is generated from that OS display.
 
-- **Launcher smoke check** — `tools/check-launcher.py` (above) guards the inverse dependency: a rename of this folder, a second display claiming it, a drifted copy of the manifest or a stale snapshot each fail it. Verified: 5/5 ok on 2026-10-30; a stray `display.json` makes it exit 1. The monorepo's `.apk.scripts/smoke.py` page still lists only `pushed`; running this script from it is handed off to the root.
+- **Launcher smoke check** — `tools/check-launcher.py` (above) guards the inverse dependency: a rename of this folder, a second display claiming it, a drifted copy of the manifest or a stale snapshot each fail it. Verified: 5/5 ok on 2026-10-30; a stray `display.json` makes it exit 1. The root's `.apk.scripts/smoke.py` runs it as the `launcher` check beside `pushed` (root 91a90267c); re-run 2026-10-31: both pass.
 - **The path is a published contract** — README now says so and that a move needs the paired edit to `OS/Bare Metal/display.json` in the same change.
 - **PR-04 stale wiki indexes** (from the SDK/contracts audit) — the regenerated lane indexes were committed by the SDK session (`ed49df3`).
