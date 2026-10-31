@@ -75,7 +75,7 @@ def main() -> int:
               f'the tile is the display\'s: {tile.get("icon")} {tile.get("name")!r} (display: {d.get("icon")} {d.get("name")!r})')
         check(tile.get('route') == route, f'the tile opens the OS window: route {tile.get("route")!r} (expected {route!r})')
     if bad:
-        print('regenerate the snapshot (python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py) '
+        print('regenerate the snapshot (python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py) '
               'or, after moving this folder, change that display\'s "launcher"')
     return 1 if bad else 0
 
