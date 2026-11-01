@@ -19,3 +19,6 @@ This folder is the Launch Pad place of the OS `Bare_Metal` window; the tile is g
 - **Launcher smoke check** — `tools/check-launcher.py` (above) guards the inverse dependency: a rename of this folder, a second display claiming it, a drifted copy of the manifest or a stale snapshot each fail it. Verified: 5/5 ok on 2026-10-30; a stray `display.json` makes it exit 1. The root's `.apk.scripts/smoke.py` runs it as the `launcher` check beside `pushed` (root 91a90267c); re-run 2026-10-31: both pass.
 - **The path is a published contract** — README now says so and that a move needs the paired edit to `OS/Bare Metal/display.json` in the same change.
 - **PR-04 stale wiki indexes** (from the SDK/contracts audit) — the regenerated lane indexes were committed by the SDK session (`ed49df3`).
+
+## Releases
+- **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
