@@ -20,5 +20,11 @@ This folder is the Launch Pad place of the OS `Bare_Metal` window; the tile is g
 - **The path is a published contract** — README now says so and that a move needs the paired edit to `OS/Bare Metal/display.json` in the same change.
 - **PR-04 stale wiki indexes** (from the SDK/contracts audit) — the regenerated lane indexes were committed by the SDK session (`ed49df3`).
 
+## Delivered 2026-11-12
+
+From this repository's own commits (the commit message is the record):
+
+- wiki: lanes, README and smoke result refreshed (wiki.py + smoke.py) (`739038f`)
+
 ## Releases
 - **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
