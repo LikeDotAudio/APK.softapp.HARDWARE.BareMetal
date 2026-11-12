@@ -16,7 +16,7 @@ Edit `PODS/POD.THIN/OS/Bare Metal/display.json` — the one source — then rege
 **Remote repository**: `https://github.com/LikeDotAudio/APK.softapp.HARDWARE.BareMetal.git` — a submodule of the monorepo.
 
 <!-- wiki:smoke -->
-**Smoke test** — ✅ PASS 1/1 since 2026-10-30 13:06 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+**Smoke test** — ✅ PASS 2/2 since 2026-11-12 00:15 EST — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
 <!-- /wiki:smoke -->
 
 ## 📚 Wiki
