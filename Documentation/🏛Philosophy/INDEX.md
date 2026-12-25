@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
+| [CHARACTER.md](CHARACTER.md) | Character — HARDWARE.BareMetal |
 | [PRINCIPLES.md](PRINCIPLES.md) | Principles — HARDWARE.BareMetal |
 <!-- /wiki:index -->
